@@ -1,0 +1,22 @@
+PSX Tech Base Kit Free - Military Base Room Sampler: changes, newest first
+
+1.2.0 (15 Dec 2026)
+- New views of the sample room and its moving pieces.
+
+1.1.0 (27 Nov 2026)
+- The corner post notched back inside the walls it joins, so a room's corner no longer shows a line
+  of the finish on the walls' other side.
+- The small health pack's green heart drawn true, on the front of the lid with the dose behind it;
+  it read as a blob, cut off at the back.
+- The display room of the single-piece images and the demo's gallery dark purple, as the page now
+  is.
+- The explosive barrel's flame drawn as a flame, three tongues licking up from a round foot; it read
+  as an arrow pointing down.
+
+1.0.3 (13 Nov 2026)
+- The tech crate has corner caps, the wall light a caged dome, the small medkit a handle and
+  latches, the wall button a round lens.
+- Metal textures toned to a softer grey, rounded outlines shaded soft.
+- Fixes: the corner posts stand proud of the walls they meet and the doorway frame a centimetre
+  into its opening, so no faces flicker where they touch.
+- The gallery: what you can use sparkles, K turns the sparkle off and on.
